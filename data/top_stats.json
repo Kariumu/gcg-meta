@@ -5,8 +5,8 @@
     "series_slug": "ntc-2026-mission5"
   },
   "totals": {
-    "events": 246,
-    "decks": 1177,
+    "events": 247,
+    "decks": 1181,
     "types": 10
   },
   "deck_type_ranking": [
@@ -17,11 +17,11 @@
         "White"
       ],
       "label": "赤/白",
-      "count": 401,
+      "count": 403,
       "share": 34.1,
-      "win_rate": 28.7,
+      "win_rate": 28.8,
       "avg_rank": 2.4,
-      "wins": 115
+      "wins": 116
     },
     {
       "type_key": "Blue+White",
@@ -31,7 +31,7 @@
       ],
       "label": "青/白",
       "count": 232,
-      "share": 19.7,
+      "share": 19.6,
       "win_rate": 28.9,
       "avg_rank": 2.4,
       "wins": 67
@@ -43,9 +43,9 @@
         "Purple"
       ],
       "label": "緑/紫",
-      "count": 186,
+      "count": 187,
       "share": 15.8,
-      "win_rate": 23.1,
+      "win_rate": 23,
       "avg_rank": 2.5,
       "wins": 43
     },
@@ -57,7 +57,7 @@
       ],
       "label": "青/緑",
       "count": 175,
-      "share": 14.9,
+      "share": 14.8,
       "win_rate": 21.1,
       "avg_rank": 2.6,
       "wins": 37
@@ -70,7 +70,7 @@
       ],
       "label": "青/赤",
       "count": 56,
-      "share": 4.8,
+      "share": 4.7,
       "win_rate": 16.1,
       "avg_rank": 2.8,
       "wins": 9
@@ -108,9 +108,9 @@
         "White"
       ],
       "label": "緑/白",
-      "count": 27,
-      "share": 2.3,
-      "win_rate": 22.2,
+      "count": 28,
+      "share": 2.4,
+      "win_rate": 21.4,
       "avg_rank": 2.4,
       "wins": 6
     },
@@ -144,56 +144,56 @@
   "card_ranking": [
     {
       "card_id": "GD01-118",
-      "decks": 651,
-      "usage_rate": 55.3
+      "decks": 654,
+      "usage_rate": 55.4
     },
     {
       "card_id": "GD04-068",
-      "decks": 584,
-      "usage_rate": 49.6
+      "decks": 587,
+      "usage_rate": 49.7
     },
     {
       "card_id": "GD05-110",
-      "decks": 412,
-      "usage_rate": 35
+      "decks": 414,
+      "usage_rate": 35.1
     },
     {
       "card_id": "GD05-111",
-      "decks": 382,
+      "decks": 384,
       "usage_rate": 32.5
     },
     {
       "card_id": "GD01-128",
       "decks": 367,
-      "usage_rate": 31.2
+      "usage_rate": 31.1
     },
     {
       "card_id": "GD01-100",
       "decks": 367,
-      "usage_rate": 31.2
+      "usage_rate": 31.1
     },
     {
       "card_id": "ST03-008",
-      "decks": 355,
-      "usage_rate": 30.2
+      "decks": 356,
+      "usage_rate": 30.1
     },
     {
       "card_id": "GD05-081",
       "decks": 317,
-      "usage_rate": 26.9
+      "usage_rate": 26.8
     },
     {
       "card_id": "GD06-064",
-      "decks": 310,
-      "usage_rate": 26.3
+      "decks": 312,
+      "usage_rate": 26.4
     },
     {
       "card_id": "ST01-010",
       "decks": 297,
-      "usage_rate": 25.2
+      "usage_rate": 25.1
     }
   ],
-  "card_ranking_denominator": 1177,
+  "card_ranking_denominator": 1181,
   "recent_events": [
     {
       "event_id": "ntcd-01M8JPXRV58TYD44JVBXP3KZHX",
@@ -548,6 +548,6 @@
   ],
   "source": {
     "latest_event_date": "2026-11-29",
-    "event_count": 2179
+    "event_count": 2180
   }
 }
