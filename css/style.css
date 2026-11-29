@@ -2719,3 +2719,12 @@ a.section-badge:hover {
   margin: -8px 0 12px;
   overflow-wrap: anywhere;
 }
+
+/* 指示書179: 共通ヘッダーが入るまでの高さの予約（#header が空のあいだだけ効く。display は指定しない＝deck-builder の display:none を壊さない）。
+   数は js/common.js の renderHeader が描くヘッダーの実際の高さ。ヘッダーの形を変えたら tests/header-reserve-check.mjs で測り直すこと */
+#header:empty{min-height:117.09375px}
+@media(max-width:768px){#header:empty{min-height:120.875px}}
+#header[data-hdr="nosub"]:empty{min-height:61px}
+@media(max-width:768px){#header[data-hdr="nosub"]:empty{min-height:78.4375px}}
+@media(min-width:769px) and (max-width:902px){#header[data-hdr="en-meta"]:empty{min-height:158.1875px}}
+#header[data-hdr="none"]:empty{min-height:0}
