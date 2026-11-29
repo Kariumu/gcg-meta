@@ -5,8 +5,8 @@
     "series_slug": "ntc-2026-mission5"
   },
   "totals": {
-    "events": 232,
-    "decks": 1117,
+    "events": 233,
+    "decks": 1121,
     "types": 10
   },
   "deck_type_ranking": [
@@ -17,9 +17,9 @@
         "White"
       ],
       "label": "赤/白",
-      "count": 388,
+      "count": 389,
       "share": 34.7,
-      "win_rate": 28.6,
+      "win_rate": 28.5,
       "avg_rank": 2.4,
       "wins": 111
     },
@@ -30,11 +30,11 @@
         "White"
       ],
       "label": "青/白",
-      "count": 211,
-      "share": 18.9,
-      "win_rate": 29.4,
+      "count": 213,
+      "share": 19,
+      "win_rate": 29.6,
       "avg_rank": 2.4,
-      "wins": 62
+      "wins": 63
     },
     {
       "type_key": "Green+Purple",
@@ -56,9 +56,9 @@
         "Green"
       ],
       "label": "青/緑",
-      "count": 165,
+      "count": 166,
       "share": 14.8,
-      "win_rate": 21.8,
+      "win_rate": 21.7,
       "avg_rank": 2.6,
       "wins": 36
     },
@@ -83,7 +83,7 @@
       ],
       "label": "青/紫",
       "count": 52,
-      "share": 4.7,
+      "share": 4.6,
       "win_rate": 26.9,
       "avg_rank": 2.5,
       "wins": 14
@@ -144,56 +144,56 @@
   "card_ranking": [
     {
       "card_id": "GD01-118",
-      "decks": 615,
+      "decks": 618,
       "usage_rate": 55.1
     },
     {
       "card_id": "GD04-068",
-      "decks": 553,
+      "decks": 555,
       "usage_rate": 49.5
     },
     {
       "card_id": "GD05-110",
-      "decks": 397,
+      "decks": 398,
       "usage_rate": 35.5
     },
     {
       "card_id": "GD05-111",
-      "decks": 368,
+      "decks": 369,
       "usage_rate": 32.9
     },
     {
       "card_id": "GD01-128",
-      "decks": 352,
+      "decks": 353,
       "usage_rate": 31.5
     },
     {
       "card_id": "GD01-100",
-      "decks": 338,
+      "decks": 340,
       "usage_rate": 30.3
     },
     {
       "card_id": "ST03-008",
-      "decks": 335,
+      "decks": 336,
       "usage_rate": 30
     },
     {
       "card_id": "GD05-081",
-      "decks": 292,
-      "usage_rate": 26.1
+      "decks": 294,
+      "usage_rate": 26.2
     },
     {
       "card_id": "GD06-064",
-      "decks": 287,
+      "decks": 288,
       "usage_rate": 25.7
     },
     {
       "card_id": "ST01-010",
-      "decks": 278,
+      "decks": 279,
       "usage_rate": 24.9
     }
   ],
-  "card_ranking_denominator": 1117,
+  "card_ranking_denominator": 1121,
   "recent_events": [
     {
       "event_id": "ntcd-01M8JPXRV58TYD44JVBXP3KZHX",
@@ -226,6 +226,41 @@
           "colors": [
             "Red",
             "White"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "ntcd-01M8JTBC44JHW8NE5S31A1Y7AN",
+      "date": "2026-11-29",
+      "store": "カードショップ彩々アミュプラザ鹿児島店",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "Red",
+            "White"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Blue",
+            "Green"
           ]
         }
       ]
@@ -509,45 +544,10 @@
           ]
         }
       ]
-    },
-    {
-      "event_id": "ntcd-01M8GESYT3YDQ5NVYVQKSZPTHB",
-      "date": "2026-11-28",
-      "store": "TSUTAYAブックセンター名豊刈谷店",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Green",
-            "Purple"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Red",
-            "White"
-          ]
-        }
-      ]
     }
   ],
   "source": {
     "latest_event_date": "2026-11-29",
-    "event_count": 2165
+    "event_count": 2166
   }
 }
