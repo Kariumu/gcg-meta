@@ -5,8 +5,8 @@
     "series_slug": "ntc-2026-mission5"
   },
   "totals": {
-    "events": 233,
-    "decks": 1121,
+    "events": 236,
+    "decks": 1133,
     "types": 10
   },
   "deck_type_ranking": [
@@ -17,11 +17,11 @@
         "White"
       ],
       "label": "赤/白",
-      "count": 389,
-      "share": 34.7,
-      "win_rate": 28.5,
+      "count": 391,
+      "share": 34.5,
+      "win_rate": 28.6,
       "avg_rank": 2.4,
-      "wins": 111
+      "wins": 112
     },
     {
       "type_key": "Blue+White",
@@ -30,9 +30,9 @@
         "White"
       ],
       "label": "青/白",
-      "count": 213,
-      "share": 19,
-      "win_rate": 29.6,
+      "count": 216,
+      "share": 19.1,
+      "win_rate": 29.2,
       "avg_rank": 2.4,
       "wins": 63
     },
@@ -43,11 +43,11 @@
         "Purple"
       ],
       "label": "緑/紫",
-      "count": 177,
+      "count": 179,
       "share": 15.8,
-      "win_rate": 22.6,
+      "win_rate": 22.9,
       "avg_rank": 2.5,
-      "wins": 40
+      "wins": 41
     },
     {
       "type_key": "Blue+Green",
@@ -56,9 +56,9 @@
         "Green"
       ],
       "label": "青/緑",
-      "count": 166,
+      "count": 168,
       "share": 14.8,
-      "win_rate": 21.7,
+      "win_rate": 21.4,
       "avg_rank": 2.6,
       "wins": 36
     },
@@ -82,9 +82,9 @@
         "Purple"
       ],
       "label": "青/紫",
-      "count": 52,
-      "share": 4.6,
-      "win_rate": 26.9,
+      "count": 53,
+      "share": 4.7,
+      "win_rate": 26.4,
       "avg_rank": 2.5,
       "wins": 14
     },
@@ -96,7 +96,7 @@
       ],
       "label": "赤/紫",
       "count": 31,
-      "share": 2.8,
+      "share": 2.7,
       "win_rate": 6.5,
       "avg_rank": 2.8,
       "wins": 2
@@ -121,11 +121,11 @@
         "Green"
       ],
       "label": "赤/緑",
-      "count": 9,
-      "share": 0.8,
-      "win_rate": 0,
-      "avg_rank": 3.1,
-      "wins": 0
+      "count": 10,
+      "share": 0.9,
+      "win_rate": 10,
+      "avg_rank": 2.9,
+      "wins": 1
     },
     {
       "type_key": "White+Purple",
@@ -134,66 +134,66 @@
         "Purple"
       ],
       "label": "白/紫",
-      "count": 3,
-      "share": 0.3,
+      "count": 4,
+      "share": 0.4,
       "win_rate": 0,
-      "avg_rank": 2.7,
+      "avg_rank": 2.5,
       "wins": 0
     }
   ],
   "card_ranking": [
     {
       "card_id": "GD01-118",
-      "decks": 618,
+      "decks": 624,
       "usage_rate": 55.1
     },
     {
       "card_id": "GD04-068",
-      "decks": 555,
-      "usage_rate": 49.5
+      "decks": 559,
+      "usage_rate": 49.3
     },
     {
       "card_id": "GD05-110",
-      "decks": 398,
-      "usage_rate": 35.5
+      "decks": 401,
+      "usage_rate": 35.4
     },
     {
       "card_id": "GD05-111",
-      "decks": 369,
-      "usage_rate": 32.9
+      "decks": 372,
+      "usage_rate": 32.8
     },
     {
       "card_id": "GD01-128",
-      "decks": 353,
-      "usage_rate": 31.5
+      "decks": 356,
+      "usage_rate": 31.4
     },
     {
       "card_id": "GD01-100",
-      "decks": 340,
-      "usage_rate": 30.3
+      "decks": 345,
+      "usage_rate": 30.5
     },
     {
       "card_id": "ST03-008",
-      "decks": 336,
+      "decks": 340,
       "usage_rate": 30
     },
     {
       "card_id": "GD05-081",
-      "decks": 294,
-      "usage_rate": 26.2
+      "decks": 298,
+      "usage_rate": 26.3
     },
     {
       "card_id": "GD06-064",
-      "decks": 288,
+      "decks": 291,
       "usage_rate": 25.7
     },
     {
       "card_id": "ST01-010",
-      "decks": 279,
-      "usage_rate": 24.9
+      "decks": 283,
+      "usage_rate": 25
     }
   ],
-  "card_ranking_denominator": 1121,
+  "card_ranking_denominator": 1133,
   "recent_events": [
     {
       "event_id": "ntcd-01M8JPXRV58TYD44JVBXP3KZHX",
@@ -261,6 +261,111 @@
           "colors": [
             "Blue",
             "Green"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "ntcd-01M8JXSJ882F8GW9X0Q83K1ZTB",
+      "date": "2026-11-29",
+      "store": "TSUTAYA BOOKSTORE宮交シティ",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Green",
+            "Purple"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Blue",
+            "Green"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "ntcd-01M8JXSH7VQAFCBS32NA1T3JVK",
+      "date": "2026-11-29",
+      "store": "TSUTAYA AVクラブ 岡富店",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Red",
+            "White"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "White",
+            "Purple"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Red",
+            "White"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Green",
+            "Purple"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "ntcd-01M8JXSG5NP5B08YCR5K2ZRP4A",
+      "date": "2026-11-29",
+      "store": "イエローサブマリン名古屋GAMESHOP",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Red",
+            "Green"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "Blue",
+            "Green"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Blue",
+            "Purple"
           ]
         }
       ]
@@ -439,115 +544,10 @@
           ]
         }
       ]
-    },
-    {
-      "event_id": "ntcd-01M8G7XR5PTSNHBH8ZXG3BQX7Q",
-      "date": "2026-11-28",
-      "store": "港北いわや",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Red",
-            "White"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 4,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        }
-      ]
-    },
-    {
-      "event_id": "ntcd-01M8GBCMAAGQCRJG33QY8A4KWK",
-      "date": "2026-11-28",
-      "store": "トレカショップ竜のしっぽ 大阪梅田店",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Red",
-            "White"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Red",
-            "White"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 4,
-          "colors": [
-            "Green",
-            "White"
-          ]
-        }
-      ]
-    },
-    {
-      "event_id": "ntcd-01M8GETWW45TS095V8Q0MP6J6P",
-      "date": "2026-11-28",
-      "store": "カードラボ池袋店",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Red",
-            "Green"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 4,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        }
-      ]
     }
   ],
   "source": {
     "latest_event_date": "2026-11-29",
-    "event_count": 2166
+    "event_count": 2169
   }
 }
