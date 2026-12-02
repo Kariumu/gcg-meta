@@ -63,13 +63,16 @@
     .ad-slot[data-kind="rect"]{min-height:272px}
     @media(max-width:339px){.ad-slot[data-kind="rect"]{display:none}}
     .ad-slot-failed,.ad-slot-none{display:none}
+    /* 指示書179 B（案c2）: 店舗の情報と地図が入るまで、下の欄を見えなくしてずれを見せない（最長 1.5 秒。stReady() で外す） */
+    main{min-height:100vh}
+    main:not(.st-ready) > #store-results-section, main:not(.st-ready) > .ad-slot, main:not(.st-ready) > #store-schedule-section{visibility:hidden}
   </style>
 </head>
 <body>
   <div id="header"></div>
 
   <main style="max-width:900px;margin:0 auto;padding:20px">
-    <nav id="breadcrumb-container" aria-label="パンくずリスト"></nav>
+    <nav id="breadcrumb-container" data-bc="none" aria-label="パンくずリスト"></nav>
 
     <div id="store-info" style="margin-bottom:24px"></div>
     <div id="loading" style="text-align:center;padding:40px;color:var(--text-muted)">読み込み中...</div>
@@ -491,6 +494,9 @@
       if (e.key === 'Escape') closePopup();
     });
 
+    // 指示書179 B（案c2）: 下の欄（大会結果・広告・予定）を見せる。店舗の情報と地図を描いた時・誤りの時・1.5 秒たった時のうち早い時
+    function stReady() { var m = document.querySelector('main'); if (m) m.classList.add('st-ready'); }
+    setTimeout(stReady, 1500);
     async function init() {
       GCG.init();
       document.getElementById('header').innerHTML = GCG.renderHeader('stores');
@@ -508,6 +514,7 @@
         link.textContent = 'スケジュールに戻る';
         link.style.cssText = 'color:var(--accent);text-decoration:none';
         errorLink.appendChild(link);
+        stReady();
         document.getElementById('loading').parentNode.insertBefore(errorLink, document.getElementById('loading').nextSibling);
         return;
       }
@@ -521,6 +528,7 @@
         if (!store) {
           document.getElementById('loading').textContent = '店舗が見つかりませんでした';
           document.getElementById('loading').style.color = '#ff5050';
+          stReady();
           return;
         }
 
@@ -563,7 +571,9 @@
         renderStoreMap(store);
         renderStoreResults(storeId, store.name);
         renderCalendar(storeEvents);
+        stReady();
       } catch(e) {
+        stReady();
         document.getElementById('loading').textContent = '情報の取得に失敗しました: ' + e.message;
         document.getElementById('loading').style.color = '#ff5050';
       }
