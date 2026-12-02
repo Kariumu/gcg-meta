@@ -2728,3 +2728,14 @@ a.section-badge:hover {
 @media(max-width:768px){#header[data-hdr="nosub"]:empty{min-height:78.4375px}}
 @media(min-width:769px) and (max-width:902px){#header[data-hdr="en-meta"]:empty{min-height:158.1875px}}
 #header[data-hdr="none"]:empty{min-height:0}
+
+/* 指示書179 B: 読み込み中の場所の予約（中身が空のあいだだけ効く）。
+   パンくず: js/common.js の renderBreadcrumb が描く高さ（Web フォントあり・Chromium と WebKit の 1px 刻みで測った値）。店舗詳細の ?id 無しのようにパンくずを出さないページは data-bc="none" で 0。
+   #share-buttons: renderShareButtons が描く高さ。ニュースの画像は 1040×720、関連カードの小さい画像は 600×838（height が auto の時だけ効く）。
+   パンくずや共有ボタンの形を変えたら測り直すこと（測り方は指示書179 第2段B の完了報告） */
+#breadcrumb:empty,#breadcrumb-container:empty{min-height:59.796875px}
+@media(min-width:769px){#breadcrumb:empty,#breadcrumb-container:empty{min-height:65.4375px}}
+#breadcrumb-container[data-bc="none"]:empty{min-height:0}
+#share-buttons:empty{min-height:44px}
+.news-card-img{aspect-ratio:auto 1040/720}
+.news-card-related-thumb{aspect-ratio:auto 600/838}
