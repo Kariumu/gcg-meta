@@ -618,7 +618,7 @@
   .s-head { display:none; }
   .r-head { display:flex; }
   .d-foot { display:flex; }
-  .db-main { display:flex; flex-direction:column; height:calc(100vh - var(--hh,0px)); }
+  .db-main { display:flex; flex-direction:column; height:calc(100vh - var(--hh,var(--hh0,61px))); }
   .db-cols { flex:1; display:flex; overflow:hidden; min-height:0; }
   #paneSearch { flex:1.35; display:flex; flex-direction:column; min-width:0; border-right:1px solid var(--line); }
   #paneDeck { flex:1; min-width:340px; max-width:420px; display:flex; flex-direction:column; background:var(--side); }
@@ -725,6 +725,13 @@ body.lang-en .rh-r { max-width:100%; flex-wrap:wrap; justify-content:flex-end; }
   .buy-sheet { top:auto; bottom:0; left:0; right:0; transform:none; width:100%; max-height:85vh; border-radius:16px 16px 0 0; padding-bottom:calc(15px + env(safe-area-inset-bottom)); }
 }
 @media (max-width:359.9px) { .bs-go, .bs-na { width:88px; } }
+/* 指示書179 B: ヘッダーの高さ --hh が入る前の既定値（.db-main の高さ）・収録弾のチップ 1 行分の予約・
+   「絞り込み」の帯（タブレットの幅）に開いた時の収録弾の印（.a-chip。Web フォントありで 27px・なしで 24px）の高さ。
+   :empty にしないのは、字体が届く前に 24px の印が入った時に帯が縮まないようにするため（印が無い時は 7px の空白が残る） */
+@media (max-width:768px){body{--hh0:78.4375px}}
+@media (max-height:520px){body{--hh0:50px}}
+#fSets.chips:empty{min-height:31px}
+#accChips{min-height:27px}
 </style>
 </head>
 <body class="db-page" data-tab="search">
@@ -764,9 +771,9 @@ body.lang-en .rh-r { max-width:100%; flex-wrap:wrap; justify-content:flex-end; }
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5a6577" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="q2" type="search" placeholder="カード名・効果・型番" autocomplete="off" data-i18n-ph>
       </div>
-      <div class="fgroup"><h4 data-i18n>色</h4><div class="chips" id="fColors"></div></div>
-      <div class="fgroup"><h4 data-i18n>カードタイプ</h4><div class="chips" id="fTypes"></div></div>
-      <div class="fgroup"><h4 data-i18n>レアリティ</h4><div class="chips" id="fRarities"></div></div>
+      <div class="fgroup"><h4 data-i18n>色</h4><div class="chips" id="fColors"><button class="chip"><span class="cdot" style="background:#4d9ff7"></span>青</button><button class="chip"><span class="cdot" style="background:#34d058"></span>緑</button><button class="chip"><span class="cdot" style="background:#f44747"></span>赤</button><button class="chip"><span class="cdot" style="background:#c8cfdb"></span>白</button><button class="chip"><span class="cdot" style="background:#b87aff"></span>紫</button></div></div>
+      <div class="fgroup"><h4 data-i18n>カードタイプ</h4><div class="chips" id="fTypes"><button class="chip">ユニット</button><button class="chip">パイロット</button><span class="chip-split"><button class="cs-main">コマンド</button><button class="cs-x" title="パイロット要素を持つコマンドで絞り込み">＋</button></span><button class="chip subp db-hidden" id="chipCmdPilot"><span class="arr">↳</span>＆パイロット</button><button class="chip">ベース</button></div></div>
+      <div class="fgroup"><h4 data-i18n>レアリティ</h4><div class="chips" id="fRarities"><button class="chip"><span class="mono">LR++</span></button><button class="chip"><span class="mono">LR+</span></button><button class="chip"><span class="mono">LR</span></button><button class="chip"><span class="mono">R+</span></button><button class="chip"><span class="mono">R</span></button><button class="chip"><span class="mono">U+</span></button><button class="chip"><span class="mono">U</span></button><button class="chip"><span class="mono">C+</span></button><button class="chip"><span class="mono">C</span></button><button class="chip"><span class="mono">LKR+</span></button><button class="chip"><span class="mono">LKU+</span></button><button class="chip"><span class="mono">LKC+</span></button></div></div>
       <div class="fgroup">
         <div class="range-h"><h4 data-i18n>レベル</h4><span class="v" id="rgLvV">-</span></div>
         <div class="drange" id="rgLv"></div>
@@ -9043,6 +9050,7 @@ function switchLang(l){
 <script src="js/common.js"></script>
 <script>
 try { document.getElementById('header').innerHTML = GCG.renderHeader('deck-builder'); } catch (e) { /* ignore */ }
+try { setHH(); } catch (e) { /* ignore 指示書179 B: ヘッダーを入れた直後に --hh を入れる */ }
 </script>
 </body>
 </html>
