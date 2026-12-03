@@ -10,14 +10,172 @@
   "month": 12,
   "start_date": "2026-12-01",
   "end_date": "2026-12-31",
-  "status": "upcoming",
+  "status": "active",
   "description": "公式トーナメント「ニュータイプチャレンジ」2026 MISSION5 の12月開催分。全国各地の店舗で行われ、開催期間は2026年12月1日〜12月31日。",
   "stats": {
-    "event_count": 0,
-    "total_result_entries": 0,
-    "total_decks": 0,
-    "by_region": {},
-    "deck_type_ranking": [],
-    "winning_decks": []
+    "event_count": 18,
+    "total_result_entries": 224,
+    "total_decks": 112,
+    "by_region": {
+      "九州": {
+        "events": 1,
+        "decks": 4
+      },
+      "関東": {
+        "events": 14,
+        "decks": 92
+      },
+      "中部": {
+        "events": 1,
+        "decks": 4
+      },
+      "関西": {
+        "events": 1,
+        "decks": 4
+      },
+      "四国": {
+        "events": 1,
+        "decks": 8
+      }
+    },
+    "deck_type_ranking": [
+      {
+        "type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "label": "青/白",
+        "count": 35,
+        "share": 31.3
+      },
+      {
+        "type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "label": "赤/白",
+        "count": 31,
+        "share": 27.7
+      },
+      {
+        "type_key": "Blue+Green",
+        "colors": [
+          "Blue",
+          "Green"
+        ],
+        "label": "青/緑",
+        "count": 17,
+        "share": 15.2
+      },
+      {
+        "type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "label": "緑/紫",
+        "count": 15,
+        "share": 13.4
+      },
+      {
+        "type_key": "Blue+Red",
+        "colors": [
+          "Blue",
+          "Red"
+        ],
+        "label": "青/赤",
+        "count": 5,
+        "share": 4.5
+      },
+      {
+        "type_key": "Green+White",
+        "colors": [
+          "Green",
+          "White"
+        ],
+        "label": "緑/白",
+        "count": 4,
+        "share": 3.6
+      },
+      {
+        "type_key": "Blue+Purple",
+        "colors": [
+          "Blue",
+          "Purple"
+        ],
+        "label": "青/紫",
+        "count": 4,
+        "share": 3.6
+      },
+      {
+        "type_key": "Red+Green",
+        "colors": [
+          "Red",
+          "Green"
+        ],
+        "label": "赤/緑",
+        "count": 1,
+        "share": 0.9
+      }
+    ],
+    "winning_decks": [
+      {
+        "type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "label": "青/白",
+        "wins": 9,
+        "count": 35,
+        "win_rate": 25.7
+      },
+      {
+        "type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "label": "緑/紫",
+        "wins": 8,
+        "count": 15,
+        "win_rate": 53.3
+      },
+      {
+        "type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "label": "赤/白",
+        "wins": 7,
+        "count": 31,
+        "win_rate": 22.6
+      },
+      {
+        "type_key": "Blue+Green",
+        "colors": [
+          "Blue",
+          "Green"
+        ],
+        "label": "青/緑",
+        "wins": 3,
+        "count": 17,
+        "win_rate": 17.6
+      },
+      {
+        "type_key": "Blue+Red",
+        "colors": [
+          "Blue",
+          "Red"
+        ],
+        "label": "青/赤",
+        "wins": 1,
+        "count": 5,
+        "win_rate": 20
+      }
+    ]
   }
 }
