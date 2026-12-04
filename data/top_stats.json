@@ -5,8 +5,8 @@
     "series_slug": "ntc-2026-mission5"
   },
   "totals": {
-    "events": 271,
-    "decks": 1321,
+    "events": 272,
+    "decks": 1325,
     "types": 10
   },
   "deck_type_ranking": [
@@ -18,7 +18,7 @@
       ],
       "label": "赤/白",
       "count": 443,
-      "share": 33.5,
+      "share": 33.4,
       "win_rate": 28.2,
       "avg_rank": 2.4,
       "wins": 125
@@ -30,9 +30,9 @@
         "White"
       ],
       "label": "青/白",
-      "count": 274,
-      "share": 20.7,
-      "win_rate": 28.5,
+      "count": 276,
+      "share": 20.8,
+      "win_rate": 28.3,
       "avg_rank": 2.4,
       "wins": 78
     },
@@ -43,9 +43,9 @@
         "Purple"
       ],
       "label": "緑/紫",
-      "count": 206,
+      "count": 207,
       "share": 15.6,
-      "win_rate": 25.2,
+      "win_rate": 25.1,
       "avg_rank": 2.5,
       "wins": 52
     },
@@ -56,11 +56,11 @@
         "Green"
       ],
       "label": "青/緑",
-      "count": 198,
+      "count": 199,
       "share": 15,
-      "win_rate": 20.7,
+      "win_rate": 21.1,
       "avg_rank": 2.6,
-      "wins": 41
+      "wins": 42
     },
     {
       "type_key": "Blue+Red",
@@ -144,57 +144,92 @@
   "card_ranking": [
     {
       "card_id": "GD01-118",
-      "decks": 738,
-      "usage_rate": 55.9
+      "decks": 740,
+      "usage_rate": 55.8
     },
     {
       "card_id": "GD04-068",
-      "decks": 662,
-      "usage_rate": 50.1
+      "decks": 663,
+      "usage_rate": 50
     },
     {
       "card_id": "GD05-110",
       "decks": 459,
-      "usage_rate": 34.7
+      "usage_rate": 34.6
     },
     {
       "card_id": "GD05-111",
       "decks": 431,
-      "usage_rate": 32.6
+      "usage_rate": 32.5
     },
     {
       "card_id": "GD01-100",
-      "decks": 409,
+      "decks": 411,
       "usage_rate": 31
     },
     {
       "card_id": "GD01-128",
       "decks": 405,
-      "usage_rate": 30.7
+      "usage_rate": 30.6
     },
     {
       "card_id": "ST03-008",
-      "decks": 400,
+      "decks": 402,
       "usage_rate": 30.3
     },
     {
       "card_id": "GD06-064",
-      "decks": 380,
+      "decks": 381,
       "usage_rate": 28.8
     },
     {
       "card_id": "GD05-081",
-      "decks": 365,
-      "usage_rate": 27.6
+      "decks": 367,
+      "usage_rate": 27.7
     },
     {
       "card_id": "ST01-010",
-      "decks": 346,
-      "usage_rate": 26.2
+      "decks": 348,
+      "usage_rate": 26.3
     }
   ],
-  "card_ranking_denominator": 1321,
+  "card_ranking_denominator": 1325,
   "recent_events": [
+    {
+      "event_id": "ntcd-01M8ZX6JKNYM65E7QSVR7FMPX4",
+      "date": "2026-12-04",
+      "store": "カードラボ天王寺店",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Blue",
+            "Green"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Green",
+            "Purple"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        }
+      ]
+    },
     {
       "event_id": "ntcd-01M8XZCMD9WGM7YS7JV1D6NVP6",
       "date": "2026-12-03",
@@ -509,45 +544,10 @@
           ]
         }
       ]
-    },
-    {
-      "event_id": "ntcd-01M8V2Q5HTVNRDX740608BJH05",
-      "date": "2026-12-02",
-      "store": "カードボックスヨコハマ本店",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 1,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        }
-      ]
     }
   ],
   "source": {
-    "latest_event_date": "2026-12-03",
-    "event_count": 2204
+    "latest_event_date": "2026-12-04",
+    "event_count": 2205
   }
 }
