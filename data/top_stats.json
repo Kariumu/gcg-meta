@@ -5,8 +5,8 @@
     "series_slug": "ntc-2026-mission5"
   },
   "totals": {
-    "events": 274,
-    "decks": 1337,
+    "events": 275,
+    "decks": 1341,
     "types": 10
   },
   "deck_type_ranking": [
@@ -17,10 +17,10 @@
         "White"
       ],
       "label": "赤/白",
-      "count": 443,
+      "count": 444,
       "share": 33.1,
       "win_rate": 28.2,
-      "avg_rank": 2.4,
+      "avg_rank": 2.5,
       "wins": 125
     },
     {
@@ -30,11 +30,11 @@
         "White"
       ],
       "label": "青/白",
-      "count": 279,
-      "share": 20.9,
-      "win_rate": 28.3,
+      "count": 282,
+      "share": 21,
+      "win_rate": 28.4,
       "avg_rank": 2.4,
-      "wins": 79
+      "wins": 80
     },
     {
       "type_key": "Green+Purple",
@@ -144,56 +144,56 @@
   "card_ranking": [
     {
       "card_id": "GD01-118",
-      "decks": 742,
-      "usage_rate": 55.5
+      "decks": 746,
+      "usage_rate": 55.6
     },
     {
       "card_id": "GD04-068",
-      "decks": 665,
-      "usage_rate": 49.7
+      "decks": 669,
+      "usage_rate": 49.9
     },
     {
       "card_id": "GD05-110",
-      "decks": 459,
+      "decks": 460,
       "usage_rate": 34.3
     },
     {
       "card_id": "GD05-111",
-      "decks": 432,
+      "decks": 433,
       "usage_rate": 32.3
     },
     {
       "card_id": "GD01-100",
-      "decks": 417,
-      "usage_rate": 31.2
+      "decks": 420,
+      "usage_rate": 31.3
     },
     {
       "card_id": "ST03-008",
       "decks": 409,
-      "usage_rate": 30.6
+      "usage_rate": 30.5
     },
     {
       "card_id": "GD01-128",
-      "decks": 405,
+      "decks": 406,
       "usage_rate": 30.3
     },
     {
       "card_id": "GD06-064",
-      "decks": 384,
-      "usage_rate": 28.7
+      "decks": 386,
+      "usage_rate": 28.8
     },
     {
       "card_id": "GD05-081",
-      "decks": 371,
-      "usage_rate": 27.7
+      "decks": 374,
+      "usage_rate": 27.9
     },
     {
       "card_id": "ST01-010",
-      "decks": 353,
-      "usage_rate": 26.4
+      "decks": 355,
+      "usage_rate": 26.5
     }
   ],
-  "card_ranking_denominator": 1337,
+  "card_ranking_denominator": 1341,
   "recent_events": [
     {
       "event_id": "ntcd-01M8ZX6JKNYM65E7QSVR7FMPX4",
@@ -296,6 +296,41 @@
           "colors": [
             "Blue",
             "Green"
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "ntcd-01M907GGB0CPBX24TK3QNZQ0RY",
+      "date": "2026-12-04",
+      "store": "カードラボアバンティ京都店",
+      "top4_colors": [
+        {
+          "rank": 1,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 2,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 3,
+          "colors": [
+            "Blue",
+            "White"
+          ]
+        },
+        {
+          "rank": 4,
+          "colors": [
+            "Red",
+            "White"
           ]
         }
       ]
@@ -509,45 +544,10 @@
           ]
         }
       ]
-    },
-    {
-      "event_id": "ntcd-01M8XARDSJTFN5RZCD7424SGQ3",
-      "date": "2026-12-03",
-      "store": "カードボックス青馬堂矢向店",
-      "top4_colors": [
-        {
-          "rank": 1,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        },
-        {
-          "rank": 2,
-          "colors": [
-            "Blue",
-            "Green"
-          ]
-        },
-        {
-          "rank": 3,
-          "colors": [
-            "Green",
-            "Purple"
-          ]
-        },
-        {
-          "rank": 4,
-          "colors": [
-            "Blue",
-            "White"
-          ]
-        }
-      ]
     }
   ],
   "source": {
     "latest_event_date": "2026-12-04",
-    "event_count": 2207
+    "event_count": 2208
   }
 }
