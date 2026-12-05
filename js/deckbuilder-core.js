@@ -201,6 +201,7 @@
   }
 
   /* ---------- 違反判定（§5.4・6種）常時新レギュ適用（§5.3） ---------- */
+  // 指示書182 裁定R0 2-7: メッセージから施行日を外した（カードごとに対象になった日が違うため。判定の処理は変えていない）
 
   function validate(deck, db, R) {
     var byId = db.byId;
@@ -259,8 +260,8 @@
     (R.banned || []).forEach(function (b) {
       if ((per.get(b) || 0) > 0) {
         v.push({ kind: 'banned', base: b, msg: en
-          ? 'Banned card: [' + nameOf(b) + '] (effective ' + EFFECTIVE_LABEL_EN + ')'
-          : '禁止カード: 〔' + nameOf(b) + '〕（' + EFFECTIVE_LABEL + '施行）', ids: idsOfBase(b) });
+          ? 'Banned card: [' + nameOf(b) + ']'
+          : '禁止カード: 〔' + nameOf(b) + '〕', ids: idsOfBase(b) });
       }
     });
 
@@ -271,8 +272,8 @@
         v.push({
           kind: 'limited', base: r.id, limit: r.count,
           msg: en
-            ? 'Restricted card: up to ' + r.count + (r.count === 1 ? ' copy' : ' copies') + ' of [' + nameOf(r.id) + '] per deck (currently ' + n + '; effective ' + EFFECTIVE_LABEL_EN + ')'
-            : '制限カード: 〔' + nameOf(r.id) + '〕は最大' + r.count + '枚まで（現在' + n + '枚・' + EFFECTIVE_LABEL + '施行）',
+            ? 'Restricted card: up to ' + r.count + (r.count === 1 ? ' copy' : ' copies') + ' of [' + nameOf(r.id) + '] per deck (currently ' + n + ')'
+            : '制限カード: 〔' + nameOf(r.id) + '〕は最大' + r.count + '枚まで（現在' + n + '枚）',
           ids: idsOfBase(r.id)
         });
       }
@@ -286,8 +287,8 @@
         v.push({
           kind: 'pair', bases: [a, b],
           msg: en
-            ? 'Banned pair: [' + nameOf(a) + '] and [' + nameOf(b) + '] cannot be used in the same deck (effective ' + EFFECTIVE_LABEL_EN + ')'
-            : '禁止ペア: 〔' + nameOf(a) + '〕×〔' + nameOf(b) + '〕は同居不可（' + EFFECTIVE_LABEL + '施行）',
+            ? 'Banned pair: [' + nameOf(a) + '] and [' + nameOf(b) + '] cannot be used in the same deck'
+            : '禁止ペア: 〔' + nameOf(a) + '〕×〔' + nameOf(b) + '〕は同居不可',
           ids: idsOfBase(a).concat(idsOfBase(b))
         });
       }
@@ -300,8 +301,8 @@
         v.push({
           kind: 'group', bases: present,
           msg: en
-            ? 'Banned pair (group): only one of the cards in this group (up to 4 copies) can be used in a deck (currently ' + present.length + ' different cards; effective ' + EFFECTIVE_LABEL_EN + ')'
-            : '禁止ペア（グループ）: グループ内は1種のみ採用可（現在' + present.length + '種・' + EFFECTIVE_LABEL + '施行）',
+            ? 'Banned pair (group): only one of the cards in this group (up to 4 copies) can be used in a deck (currently ' + present.length + ' different cards)'
+            : '禁止ペア（グループ）: グループ内は1種のみ採用可（現在' + present.length + '種）',
           note: (en && bp.group.st05_exception && Object.prototype.hasOwnProperty.call(NOTE_EN, bp.group.st05_exception))
             ? NOTE_EN[bp.group.st05_exception]
             : (bp.group.st05_exception || ''),
